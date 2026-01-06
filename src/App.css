@@ -1,0 +1,134 @@
+.app {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  min-height: 100vh;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+  background: #333;
+  color: white;
+  font-size: 14px;
+}
+
+.top-bar label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.time-display {
+  margin-left: auto;
+  margin-right: 50px;
+  text-align: center;
+  background: #444;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.simulation-canvas {
+  display: block;
+  margin: 0 auto;
+  border: 2px solid #333;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  background: #ddd;
+}
+
+.fire-btn {
+  font-size: 24px;
+  padding: 10px 30px;
+  background: #C00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.play-btn {
+  font-size: 24px;
+  padding: 10px 20px;
+  background: #900;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.info-box {
+  display: flex;
+  gap: 30px;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.sliders {
+  display: flex;
+  gap: 40px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.group {
+  min-width: 200px;
+}
+
+.group h3 {
+  margin: 0 0 15px 0;
+  text-align: center;
+  color: #555;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+label span {
+  text-align: right;
+  font-weight: bold;
+}
+.fire-button {
+  background-color: #C00;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 15px 50px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: all 0.2s;
+}
+
+.fire-button:hover {
+  background-color: #A00;
+  transform: scale(1.05);
+}
+
+.fire-button:disabled {
+  background-color: #666;
+  cursor: not-allowed;
+  transform: none;
+}
